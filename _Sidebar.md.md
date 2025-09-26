@@ -13,6 +13,6 @@
 
 ❓ [FAQ](FAQ)
 
-📩 [Contact](Contact)
-
 📘 [References](References)
+
+📩 [Contact](Contact)
