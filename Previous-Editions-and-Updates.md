@@ -1,8 +1,8 @@
-# Previous Editions
+## Previous Editions
 
 The competition has been held in the following editions:
 
-## **2<sup>nd</sup> Edition**: ICST 2025 and SBFT@ICSE 2025
+### **2<sup>nd</sup> Edition**: ICST 2025 and SBFT@ICSE 2025
   - [Competition Call](https://github.com/skhatiri/UAV-Testing-Competition/tree/ICST/SBFT_2025)
   - Competition Reports: [ICST](https://github.com/skhatiri/UAV-Testing-Competition/tree/master/reports/UAV_Competition_ICST_2025.pdf), [SBFT](https://github.com/skhatiri/UAV-Testing-Competition/tree/master/reports/UAV_Competition_SBFT_2025.pdf)
   - [Evaluation Artifacts](https://doi.org/10.5281/zenodo.14714469)
@@ -18,7 +18,7 @@ The competition has been held in the following editions:
 |   **Surrealist**  |  Baseline |      2     |  52 (11) |   4.16 (3)   |   0.21 (6)   |  9 (3)  |   1.93 (3)   |   0.20 (6)   |   9 (1) |   0.11 (4)   |   0.18 (6)   |   6.21 (10)   |   0.60 (18)  |    12.00 (4)   |
 |  **OptObstacles** |    SBFT   |     2,3    |   3 (1)  |   0.44 (5)   |   0.93 (2)   |  7 (0)  |   0.00 (6)   |   0.92 (2)   |  2 (0)  |   0.00 (5)   | **0.89 (1)** |    0.44 (16)  |   2.75 (5)   |    13.25 (6)   |
 
-## **1<sup>st</sup> Edition**: SBFT@ICSE 2024
+### **1<sup>st</sup> Edition**: SBFT@ICSE 2024
   - [Competition Call](https://github.com/skhatiri/UAV-Testing-Competition/tree/SBFT2024)
   - [Competition Report](https://github.com/skhatiri/UAV-Testing-Competition/tree/master/reports/UAV_Competition_SBFT_2024.pdf)
   - [Evaluation Artifacts](https://doi.org/10.5281/zenodo.10605583)
@@ -36,10 +36,10 @@ The competition has been held in the following editions:
 | [TAIiST](https://github.com/Trusted-AI-in-System-Test/UAV-Testing-Competition)        | [2-4]      | 7   | 0,81  | 13  | 0,00  | 6   | 0,43  | 11  | 1,57  | 29  | 1,67  | 22  | 1,33  | 33        | 5,81       | 7           |
 | **SUM**                                                                               |            | 215 | 34,40 | 303 | 48,39 | 311 | 18,51 | 263 | 18,91 | 530 | 48,67 | 305 | 33,19 |           |            |             |
 
-# Updates
+## Updates
 
 
-## Important Updates (8.12.2023)
+### Important Updates (8.12.2023)
 
 - Due to multiple requests, we are implementing a grace period. You can update your submissions until 10.12.2023 (AoE).
 - In the meantime, we are checking if we can run and evaluate your submitted codes. We will let you know if we got problems and ask for an update if needed.
@@ -48,17 +48,17 @@ The competition has been held in the following editions:
 
   `SIMULATION_TIMEOUT=300 python3 cli.py generate case_studies/mission1.yaml 100`
 
-## Important Updates (4.12.2023)
+### Important Updates (4.12.2023)
 
 - Recent [Aerialist update](https://github.com/skhatiri/Aerialist/pull/14) lets you set a timeout period for simulations. After timeout is reached, simulation is aborted and you can access the flight log and plot of the unfinished test.
 - This can help with identifying the test cases that take too much time to finish, and before you were not able to check the logs to understand why.
 
-## Important Updates (28.11.2023)
+#3# Important Updates (28.11.2023)
 
 - Sumbmission Deadline is extended to 7.12.2023 (AoE).
 - Make Sure to follow the below requirements in your submission.
 
-## Important Updates (21.11.2023)
+### Important Updates (21.11.2023)
 
 - Submission requirements and guideline is now available. [Check Here](Submission-Requirements).
 - Make sure to review and integrate the recent updates to the [code samples](https://github.com/skhatiri/UAV-Testing-Competition/tree/master/snippets) into your code where needed.
