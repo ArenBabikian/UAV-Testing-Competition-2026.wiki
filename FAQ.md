@@ -1,5 +1,7 @@
 This page includes a list of _frequently asked questions_ relating to various aspects of the UAV testing competition.
 
+You may also refer to (and contribute to) the [Discussions Page](https://github.com/skhatiri/UAV-Testing-Competition/discussions), where you may find user-submitted questions and corresponding answers.
+
 # Competition Details
 
 1) **I am not sure if I get what you meant by Hard Fail? It is mentioned as if there is a collision with any of the obstacles in the environment. How can we check for that? What is the output of the simulator in this case? Will simulation continue after crashing to an obstacle and what is the output or min distance in this case?**
