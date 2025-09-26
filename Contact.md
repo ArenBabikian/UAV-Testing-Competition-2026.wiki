@@ -1,8 +1,4 @@
-Rfer to FAQ
-
-Refer to Discussion
-
-You can contact us directly using email:
+For any questions, comments or suggestions, feel free to contact us directly by email:
 
 - Sajad Khatiri (University of Bern) - <sajad.mazraehkhatiri@unibe.ch>
 - Prasun Saurabh (Università della Svizzera italiana) - <saurap@usi.ch>
