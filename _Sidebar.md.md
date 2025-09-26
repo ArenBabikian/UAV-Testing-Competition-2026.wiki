@@ -4,9 +4,9 @@
 
 🔍 [Competition Overview](Competition-Overview)
 
-🧪 [Test Case Generation](Test-Case-Generation)
-
-📜 [Submission and Evaluation](Submission-and-Evaluation)
+🏃 [Getting Started](Getting-Started)
+- 🧪 [Test Case Generation](Test-Case-Generation)
+- 📜 [Submission and Evaluation](Submission-and-Evaluation)
 
 ⏰ [Previous Editions and Updates](Previous-Editions-and-Updates)
 
