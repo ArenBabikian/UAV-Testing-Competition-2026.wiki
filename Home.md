@@ -4,9 +4,10 @@ Welcome to the UAV Testing Competition Wiki!
 
 🔍 [Competition Overview](Competition-Overview)
 
-🧪 [Test Case Generation](Test-Case-Generation)
-
-📜 [Submission and Evaluation](Submission-and-Evaluation)
+🚀 [Getting Started](Getting-Started)
+- 📜 [Submission Requirements](Submission-Requirements)
+- 🧪 [Test Case Generation](Test-Case-Generation)
+- 📈 [Evaluation](Evaluation)
 
 ⏰ [Previous Editions and Updates](Previous-Editions-and-Updates)
 
@@ -15,6 +16,7 @@ Welcome to the UAV Testing Competition Wiki!
 📩 [Contact](Contact)
 
 📘 [References](References)
+
 
 
 📚 [References](References)
