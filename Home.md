@@ -2,8 +2,6 @@
 
 Welcome to the UAV Testing Competition Wiki!
 
-🏠 [Home](Home)
-
 🔍 [Competition Overview](Competition-Overview)
 
 🧪 [Test Case Generation](Test-Case-Generation)
