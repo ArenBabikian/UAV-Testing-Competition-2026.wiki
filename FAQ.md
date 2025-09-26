@@ -25,7 +25,7 @@ you will get a very low distance (<0.3 or so -because of the size of the drone i
 Each individual simulation executed during the test generation is calculated once. If you run the same test case n times - n simulations - (to check for a nondeterministic behavior), it will be calculated n times.
 
 6) **Does the UAV have a size (i.e., we need to consider its occupancy) or can we consider it as a point without size?**
-> The UAV used in the simulations is called Iris (https://docs.px4.io/v1.12/en/simulation/gazebo.html). You can find its physical characteristics. The distances calculated by the platform consider it as a point (in the center). You can also consider its size in your test generation process if you prefer, but there is no obligation.
+> The UAV used in the simulations is called [Iris](https://docs.px4.io/v1.12/en/simulation/gazebo.html). You can find its physical characteristics. The distances calculated by the platform consider it as a point (in the center). You can also consider its size in your test generation process if you prefer, but there is no obligation.
 
 7) **How do we know if the flight mission is physically feasible? Are there some constraints on the distance between objects? How do we know if a generated test is invalid? Is waiting for the timeout the only way?**
 > Currently, there is no automated way of predicting the feasibility of the test cases. If the simulation takes too long (time out), especially if more than once, you can conclude that the simulation did not finish correctly, and probably the timeout passed.
