@@ -11,7 +11,7 @@ If you use this tool in your research, please cite the following papers:
   }
   ````
 
-- **Sajad Khatiri**, Prasun Saurabh, Timothy Zimmermann, Charith Munasinghe, Christian Birchler, and Sebastiano Panichella, "SBFT Tool Competition 2024 - CPS-UAV Test Case Generation Track," *In 2024 IEEE/ACM International Workshop on Search-Based and Fuzz Testing*. [Link](reports/UAV_Competition_SBFT_2024.pdf).
+- **Sajad Khatiri**, Prasun Saurabh, Timothy Zimmermann, Charith Munasinghe, Christian Birchler, and Sebastiano Panichella, "SBFT Tool Competition 2024 - CPS-UAV Test Case Generation Track," *In 2024 IEEE/ACM International Workshop on Search-Based and Fuzz Testing*. [Link](https://dl.acm.org/doi/10.1145/3643659.3643931).
 
   ````{code-block} bibtex
   @inproceedings{SBFT-UAV2024,
