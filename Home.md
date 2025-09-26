@@ -13,9 +13,6 @@ Welcome to the UAV Testing Competition Wiki!
 
 ❓ [FAQ](FAQ)
 
-📩 [Contact](Contact)
-
-📘 [References](References)
-
 📚 [References](References)
 
+📩 [Contact](Contact)
