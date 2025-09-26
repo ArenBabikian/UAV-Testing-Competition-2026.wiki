@@ -2,7 +2,7 @@ This page includes a list of _frequently asked questions_ relating to various as
 
 You may also refer to (and contribute to) the [Discussions Page](https://github.com/skhatiri/UAV-Testing-Competition/discussions), where you may find user-submitted questions and corresponding answers.
 
-# Competition Details
+## Competition Details
 
 1) **I am not sure if I get what you meant by Hard Fail? It is mentioned as if there is a collision with any of the obstacles in the environment. How can we check for that? What is the output of the simulator in this case? Will simulation continue after crashing to an obstacle and what is the output or min distance in this case?**
 > Regarding the crashing scenarios, in most cases, the simulation will continue as usual and you can detect the collision using the distance.
@@ -34,7 +34,7 @@ You can add some simple sanity checks to the obstacle configurations (e.g., havi
 8) **How is the budget managed? Do we need to set a maximum number of possible simulations inside our code (as in the random generator given as an example)? Or will the pipeline of the competition stop our generator after a maximum number of simulations have been called?**
 > The random generator is a good example of how the interface of your final test generator should look like. You need to take the case study, and the generation budget as inputs, and stop the generation process before running out of budget. The platform will not check the budget automatically, but we will make sure that your code does not go over the budget.
 
-# Runtime Debugging
+## Runtime Debugging
 
 1) **We produced an example in which the obstacle is not too tall (h=5) and the UAV flies over the obstacle without any collision. However, the code returns that the minimum distance with the obstacle is 0.**
 > The current implementation of the distance only considers the (x,y) dimensions. The reason is that we expected the obstacles to be tall enough that the drone had no way to go above them.
