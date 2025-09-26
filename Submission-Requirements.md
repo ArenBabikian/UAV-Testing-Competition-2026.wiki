@@ -1,8 +1,3 @@
-## Getting started
-Please read one of the two reports of the previous edition ([SBFT@ICSE](/reports/UAV_Competition_SBFT_2025.pdf), [ICST](reports/UAV_Competition_ICST_2025.pdf)) in detail to gain a better understanding of the competition guidelines, evaluation criteria, and process. Some details may vary in the new edition (e.g., the evaluation metrics).
-
-## Submission Requirements
-
 ### Test Generator Requirements
 
 We ask all the competition participants to follow the following requirements and guidelines while developing their approach. This will make sure that we can adequately run and evaluate your approach.
