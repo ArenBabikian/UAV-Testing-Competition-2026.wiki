@@ -4,7 +4,7 @@ The competition has been held in the following editions:
 
 ## **2<sup>nd</sup> Edition**: ICST 2025 and SBFT@ICSE 2025
   - [Competition Call](https://github.com/skhatiri/UAV-Testing-Competition/tree/ICST/SBFT_2025)
-  - Competition Reports: [ICST](reports/UAV_Competition_ICST_2025.pdf), [SBFT](reports/UAV_Competition_SBFT_2025.pdf)
+  - Competition Reports: [ICST](https://github.com/skhatiri/UAV-Testing-Competition/tree/master/reports/UAV_Competition_ICST_2025.pdf), [SBFT](https://github.com/skhatiri/UAV-Testing-Competition/tree/master/reports/UAV_Competition_SBFT_2025.pdf)
   - [Evaluation Artifacts](https://doi.org/10.5281/zenodo.14714469)
   - [Competition Ranking](https://github.com/skhatiri/UAV-Testing-Competition/tree/ICST/SBFT_2025#evaluation-report-and-ranking) (also included below)
 
@@ -20,7 +20,7 @@ The competition has been held in the following editions:
 
 ## **1<sup>st</sup> Edition**: SBFT@ICSE 2024
   - [Competition Call](https://github.com/skhatiri/UAV-Testing-Competition/tree/SBFT2024)
-  - [Competition Report](reports/UAV_Competition_SBFT_2024.pdf)
+  - [Competition Report](https://github.com/skhatiri/UAV-Testing-Competition/tree/master/reports/UAV_Competition_SBFT_2024.pdf)
   - [Evaluation Artifacts](https://doi.org/10.5281/zenodo.10605583)
   - [Competition Ranking](https://github.com/skhatiri/UAV-Testing-Competition/tree/SBFT2024-Results#evaluation-report-and-ranking) (also included below)
 
@@ -60,6 +60,6 @@ The competition has been held in the following editions:
 
 ## Important Updates (21.11.2023)
 
-- Submission requirements and guideline is now available. [Check Here](./docs/submission.md).
-- Make sure to review and integrate the recent updates to the [code samples](./snippets/) into your code where needed.
+- Submission requirements and guideline is now available. [Check Here](Submission-Requirements).
+- Make sure to review and integrate the recent updates to the [code samples](https://github.com/skhatiri/UAV-Testing-Competition/tree/master/snippets) into your code where needed.
 - Make sure to pull/install the latest version of [Aerialist](https://github.com/skhatiri/Aerialist).
