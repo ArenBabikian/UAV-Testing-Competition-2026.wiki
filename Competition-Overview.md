@@ -1,5 +1,3 @@
-In this page, we provide an overview of _Competition Details_.
-
 ## Overview
 
 Multiple studies have proven that many UAV bugs can be potentially detected before field tests if proper simulation-based testing is in place. This suggests the need for further research on setting up simulation environments that test UAVs' behavior in diverse, complex, and realistic scenarios.
