@@ -17,7 +17,5 @@ Welcome to the UAV Testing Competition Wiki!
 
 📘 [References](References)
 
-
-
 📚 [References](References)
 
