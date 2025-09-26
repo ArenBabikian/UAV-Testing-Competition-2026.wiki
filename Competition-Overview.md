@@ -12,10 +12,9 @@ In the UAV Testing Competition, we aim to provide software testing researchers w
 - We create challenging scenarios for PX4-Avoidance by placing static obstacles on the UAV's path.
 - The ultimate goal is to find some specific obstacle configurations (size, position) that could lead to a crash or unsafe flight by the autopilot, as seen in the image below.
 
-<p align="center"><img src="https://github.com/skhatiri/UAV-Testing-Competition/snippets/case_studies/mission2-failing.png" alt="sample test plot" width="60%"/></p>
-
-![mission2-failing](https://github.com/skhatiri/UAV-Testing-Competition/snippets/case_studies/mission2-failing.png)
-
+<p align="center">
+<img width="640" height="480" alt="mission2-failing" src="https://github.com/user-attachments/assets/86e6ccde-48a1-4284-bebc-fb91055b5afd" />
+</p>
 
 ## Competition Goal
 
