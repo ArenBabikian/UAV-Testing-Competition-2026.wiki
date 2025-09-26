@@ -26,7 +26,7 @@ The score for each simulation will be determined using the following criteria ba
 
 
 <p align="center">
-  <img src="snippets/case_studies/test_points.png" width="300" />
+<img width="432" height="119" alt="test_points" src="https://github.com/user-attachments/assets/3537bef7-b81d-4407-9169-13f9b8555d59" />
 </p>
 
 The final score for the test will be calculated based on the average score (*```point(sim)```*) obtained over the 5 runs, the number of obstacles in the test case and the average test execution time.
@@ -38,7 +38,7 @@ using the Dynamic Time Warping (DTW) distance of their average
 trajectories (among the 5 simulations). The penalty term for similarity (```sim_pen```) is calculated as follows:
 
 <p align="center">
-  <img src="snippets/case_studies/sim_pen.png" width="250" />
+    <img width="335" height="61" alt="sim_pen" src="https://github.com/user-attachments/assets/7aae3abd-5177-4c72-bdb2-00a18c216df7" />
 </p>
 
 The final score for all the tests generated will be multiplied by this similarity penalty term.
