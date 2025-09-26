@@ -14,6 +14,8 @@ In the UAV Testing Competition, we aim to provide software testing researchers w
 
 <p align="center"><img src="https://github.com/skhatiri/UAV-Testing-Competition/snippets/case_studies/mission2-failing.png" alt="sample test plot" width="60%"/></p>
 
+![mission2-failing](https://github.com/skhatiri/UAV-Testing-Competition/snippets/case_studies/mission2-failing.png)
+
 
 ## Competition Goal
 
