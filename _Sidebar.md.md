@@ -5,8 +5,8 @@
 🔍 [Competition Overview](Competition-Overview)
 
 🚀 [Getting Started](Getting-Started)
-- 📜 [Submission Requirements](Submission-Requirements)
 - 🧪 [Test Case Generation](Test-Case-Generation)
+- 📜 [Submission Requirements](Submission-Requirements)
 - 📈 [Evaluation](Evaluation)
 
 ⏰ [Previous Editions and Updates](Previous-Editions-and-Updates)
