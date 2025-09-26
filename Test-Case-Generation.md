@@ -12,7 +12,7 @@ Aerialist models a UAV test case with the following set of *test properties* and
 
 - **Expectation (optional)**: a time series of certain sensor readings that the test flights are expected to follow closely.
 
-Using a predefined [test-description yaml file](snippets/case_studies/) is the easiest way to define the test case.
+Using a predefined [test-description yaml file](https://github.com/skhatiri/UAV-Testing-Competition/tree/master/snippets/case_studies/) is the easiest way to define the test case.
 
 ```yaml
 # mission2.yaml
@@ -31,7 +31,10 @@ test:
   commands_file: case_studies/mission-commands.csv
 ```
 
-<p align="center"><img src="snippets/case_studies/mission2.png" alt="case study 2" width="60%"/></p>
+<p align="center">
+<img width="640" height="480" alt="mission2" src="https://github.com/user-attachments/assets/38ce331e-73e2-4d5c-a7df-09c388da9e29" />
+
+</p>
 
 **The competition Test Generators are only allowed to manipulate the obstacles in the environment.**
 For simplicity, we only consider box-shaped obstacles.
@@ -67,7 +70,9 @@ simulation:
 
 The below image shows the drone flight trajectory during the execution of the above test case:
 
-<p align="center"><img src="snippets/case_studies/mission2-2.png" alt="case study 2" width="60%"/></p>
+<p align="center">
+<img width="640" height="480" alt="mission2-2" src="https://github.com/user-attachments/assets/6ae32491-9914-4bcb-92e3-f8a10c4930a2" />
+</p>
 
 
 
@@ -103,7 +108,7 @@ These case studies include a predefined flight mission, relevant drone configura
 
 The test generators are then expected to place obstacles inside a predefined area in the simulation environment.
 
-A few [**sample case studies**](./snippets/case_studies/) (similar to the above scenarios) are provided to help you develop your test generators.
+A few [sample case studies](https://github.com/skhatiri/UAV-Testing-Competition/tree/master/snippets/case_studies/) (similar to the above scenarios) are provided to help you develop your test generators.
 Some other similar case studies will be used for evaluation.
 
 Each case study specifies a trajectory for the UAV to follow, along with the drone and simulation configurations. The drone trajectory is defined in the ```.plan``` file.
@@ -135,10 +140,10 @@ The developped test generators should encourage the failing test cases (hard fai
 
 - Obstacles **must not collide** with each other, and they must be placed directly on the ground (z=0). -->
 
-A sample test generator using a random approach is documented and made available [here](./snippets/)
+A sample test generator using a random approach is documented and made available [here](https://github.com/skhatiri/UAV-Testing-Competition/tree/master/snippets/)
 <!-- 
 * ***[Surrealist](https://github.com/skhatiri/Surrealist)*** : It is a tool that provides a search-based Test 
 generation approach for UAV software. It provides an implementation for different testing goals like replication of 
 real-world tests in simulation, generating non-deterministic test cases, and generating more challenging test cases
 based on a given test. This tool internally uses Aerialist to evaluate the test cases. -->
-Due to the computational complexity of evaluation, we ask all the participats to rank their test cases based on their performance i.e. the submitted test generator should return the tests cases in the decreasing order of their quality accordig to the authors' evaluation. We will use this ranking to prioritize the execution of the test cases in the evaluation process. We decribe the critera for the evaluation of the test cases in the [Evaluation](#evaluation) section.
+Due to the computational complexity of evaluation, we ask all the participats to rank their test cases based on their performance i.e. the submitted test generator should return the tests cases in the decreasing order of their quality accordig to the authors' evaluation. We will use this ranking to prioritize the execution of the test cases in the evaluation process. We decribe the critera for the evaluation of the test cases in the [Evaluation](Evaluation) page.
