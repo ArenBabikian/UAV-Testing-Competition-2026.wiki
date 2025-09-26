@@ -1,6 +1,6 @@
-Welcome to the UAV-Testing-Competition-2026 wiki!
+# 📚 UAV Testing Competition Wiki
 
-## 📖 UAV Testing Competition Wiki
+Welcome to the UAV-Testing-Competition-2026 wiki!
 
 🏠 [Home](Home)
 
@@ -15,6 +15,9 @@ Welcome to the UAV-Testing-Competition-2026 wiki!
 ❓ [FAQ](FAQ)
 
 📩 [Contact](Contact)
+
+📘 [References](References)
+
 
 📚 [References](References)
 
