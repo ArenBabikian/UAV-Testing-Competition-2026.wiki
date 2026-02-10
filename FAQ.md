@@ -53,7 +53,7 @@ Here is the code to save the YAML representation of each test case (which also i
 You can also load test case properties from YAML similar to the code here. You will then have access to the obstacle properties (if any).
 
 5) **Do we need to use the class TestCase in our generator or can we implement our own?**
-> This is only a sample code to help you. You can implement your own class or extend it as you wish, but you should keep using the Aerialist functionalities and built-in classes (specifically DroneTest) for test case properties.
+> This is only a sample code to help you. You can implement your own class or extend it as you wish, but you should keep using the Aerialist functionalities and built-in classes (specifically AerialistTest) for test case properties.
 
 6) **I still get some results like the image below, in which the drone is passing through the obstacle. While the height of my obstacles are between 15 and 30 meters.**
 > The reason is that you are probably directly changing the Obstacle properties in your code, instead of creating a new Obstacle object. The Obstacle class is not designed to be reusable. i.e., you should not use the same object and directly change its size or position.<br><br>
