@@ -38,6 +38,9 @@ The competition has been held in the following editions:
 
 ## Updates
 
+### Important Updates (1.12.2025)
+
+- **The submission deadline for [SBFT@ICSE](https://search-based-and-fuzz-testing.github.io/sbft26/) has been extended to 7.12.2025 (AoE) to give participants additional time to improve their methods.**
 
 ### Important Updates (8.12.2023)
 
