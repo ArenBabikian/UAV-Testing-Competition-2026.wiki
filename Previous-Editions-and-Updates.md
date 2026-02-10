@@ -40,7 +40,7 @@ The competition has been held in the following editions:
 
 ### Important Updates (1.12.2025)
 
-- **The submission deadline for [SBFT@ICSE](https://search-based-and-fuzz-testing.github.io/sbft26/) has been extended to 7.12.2025 (AoE) to give participants additional time to improve their methods.**
+- The submission deadline for [SBFT@ICSE](https://search-based-and-fuzz-testing.github.io/sbft26/) has been extended to 7.12.2025 (AoE) to give participants additional time to improve their methods.
 
 ### Important Updates (8.12.2023)
 
@@ -56,7 +56,7 @@ The competition has been held in the following editions:
 - Recent [Aerialist update](https://github.com/skhatiri/Aerialist/pull/14) lets you set a timeout period for simulations. After timeout is reached, simulation is aborted and you can access the flight log and plot of the unfinished test.
 - This can help with identifying the test cases that take too much time to finish, and before you were not able to check the logs to understand why.
 
-#3# Important Updates (28.11.2023)
+### Important Updates (28.11.2023)
 
 - Sumbmission Deadline is extended to 7.12.2023 (AoE).
 - Make Sure to follow the below requirements in your submission.
